@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tarjeta">
+
+        <h1>🎉 Fiesta de Cumpleaños 🎉</h1>
+
+        <p class="nombre">
+            Dioni Margarita Tornez Hernández
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176"
+             alt="Fiesta">
+
+        <div class="info">
+            <p>📅 Fecha: 20 de Junio 2026</p>
+            <p>⏰ Hora: 7:00 PM</p>
+            <p>📍 Lugar: Salón Jardín México</p>
+        </div>
+
+        <button onclick="confirmar()">
+            Confirmar Asistencia
+        </button>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+body{
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.tarjeta{
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+h1{
+    color: #ff4081;
+}
+
+.nombre{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.info{
+    margin-top: 15px;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    background: #ff4081;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #e91e63;
+}
+
+#mensaje{
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
